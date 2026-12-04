@@ -1,0 +1,44 @@
+[
+ {
+  "nom": "piste-paris.jpg",
+  "titre": "Piste Cyclable Paul Varry, Paris III",
+  "auteur": "Chabe01",
+  "licence": "CC BY-SA 4.0"
+ },
+ {
+  "nom": "parties.jpg",
+  "titre": "Annotated bicycle",
+  "auteur": "Julius.kusuma",
+  "licence": "CC BY-SA 3.0"
+ },
+ {
+  "nom": "fixies.jpg",
+  "titre": "3 Fixed-gear bicycles",
+  "auteur": "CRCHF",
+  "licence": "CC BY-SA 4.0"
+ },
+ {
+  "nom": "cedez-passage.jpg",
+  "titre": "Panonceau M12a - Rue de Genève - Gaillard",
+  "auteur": "MHM55",
+  "licence": "CC BY-SA 4.0"
+ },
+ {
+  "nom": "sas-velo.jpg",
+  "titre": "Sas vélo Paris",
+  "auteur": "ATVFF75",
+  "licence": "CC BY-SA 4.0"
+ },
+ {
+  "nom": "antivol-u.jpg",
+  "titre": "Locked urban hipster bike (28639494327)",
+  "auteur": "Markus Spiske",
+  "licence": "CC0"
+ },
+ {
+  "nom": "valve-presta.jpg",
+  "titre": "Presta valve close",
+  "auteur": "Ralf Roletschek",
+  "licence": "GFDL 1.2"
+ }
+]
